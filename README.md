@@ -1,5 +1,5 @@
 # Moon
-A superset of Lua. Compiled. Easy. Windows.
+A superset of Lua. Compiled. Easy. Fast.
 
 
 ### Logo and Info
@@ -10,3 +10,4 @@ A superset of Lua. Compiled. Easy. Windows.
 [![Version](https://img.shields.io/badge/version-1.0-blue)](https://github.com/Kinshuk14/RunLang) 
 [![License](https://img.shields.io/badge/license-Apache_2.0-green)](LICENSE) 
 [![Platform](https://img.shields.io/badge/platform-Windows-orange)](https://github.com/Kinshuk14/RunLang)
+
